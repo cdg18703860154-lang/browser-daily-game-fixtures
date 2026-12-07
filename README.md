@@ -20,5 +20,6 @@ node --test examples/*/*.test.mjs
 | [Krillion Car](examples/car) | Integer score converts directly into distance on a themed stage. |
 | [Krillion Marvel](examples/marvel) | A suggested correction requires confirmation before it scores. |
 | [Swervle](examples/swervle) | A timed run validates directional checkpoints in order. |
+| [Seeker Training](examples/seeker-training) | Correct answers determine height, while rarity and duplicate events follow separate rules. |
 
 The fixtures contain no live answer data, third-party artwork, or code from the games.
