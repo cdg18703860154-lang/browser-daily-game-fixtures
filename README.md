@@ -22,5 +22,7 @@ node --test examples/*/*.test.mjs
 | [Swervle](examples/swervle) | A timed run validates directional checkpoints in order. |
 | [Seeker Training](examples/seeker-training) | Correct answers determine height, while rarity and duplicate events follow separate rules. |
 | [Batter Hurry!](examples/batter-hurry) | Failed guesses keep the deadline, while a timely accepted answer stops the clock. |
+| [Scorillion](examples/scorillion) | A three-second reading preview gives way to a fixed 25-second answer window. |
+| [mlbkrillion.org](examples/mlbkrillion) | Replaying the Daily uses the same question order and preserves the original score. |
 
 The fixtures contain no live answer data, third-party artwork, or code from the games.
